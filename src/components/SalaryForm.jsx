@@ -66,9 +66,9 @@ export default function SalaryForm({ employee, onSave, saving }) {
       </div>
 
       <p className="section-desc">
-        Total gross includes employer PF. Salary gross = total gross − employer PF.
-        Basic = 50% of salary gross · HRA = 50% of basic · Special = remainder ·
-        Employee PF = {pfPercent}% of MIN(basic, ₹15,000), pro-rated by paid days · Professional tax = ₹{PAYROLL_DEFAULTS.professionalTax}
+        Monthly total gross is CTC (gross earnings + employer PF). Gross earnings = CTC − employer PF.
+        Basic = 25/47 · HRA = 11/47 · Special = 11/47 of gross earnings ·
+        Employer &amp; employee PF = {pfPercent}% of basic, pro-rated by paid days · Professional tax = ₹{PAYROLL_DEFAULTS.professionalTax}
       </p>
 
       <div className="form-group">
